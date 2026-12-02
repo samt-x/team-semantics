@@ -3,7 +3,7 @@ id: 3a11cc0c-3339-4a31-89a5-6a869a6c5793
 title: "Tasks and progress"
 linkTitle: "Tasks and progress"
 weight: 10
-lastmod: 2026-11-20T01:51:48+01:00
+lastmod: 2026-12-02T02:27:38+01:00
 last_editor: Erik Hagen
 
 ---
